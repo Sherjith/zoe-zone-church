@@ -1,4 +1,4 @@
-4
+5
 index.html
 app.js
 style.css
@@ -13,3 +13,5 @@ fonts/anek-tamil-tamil-400-normal.woff2
 fonts/anek-tamil-tamil-500-normal.woff2
 fonts/anek-tamil-tamil-700-normal.woff2
 fonts/anek-tamil-tamil-800-normal.woff2
+fonts/noto-serif-tamil-latin-600-normal.woff2
+fonts/noto-serif-tamil-tamil-600-normal.woff2
