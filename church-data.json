@@ -1,12 +1,14 @@
 {
- "id": "da3b62d3-dd81-49e3-8fa4-4e5cd13daf5e",
+ "id": "60488282-7ef7-458b-98e1-3c53eccb9ef6",
  "info": {
   "name": "Zoe Zone Church",
   "nameTa": "ஸோயி ஸோன் சபை",
   "phone": "919894783818",
   "address": "",
   "addressTa": "",
-  "photo": "pastor.jpg"
+  "photo": "pastor.jpg",
+  "pastor": "Pastor Sam Smith",
+  "pastorTa": "போதகர் சாம் ஸ்மித்"
  },
  "ann": [],
  "ev": [],
