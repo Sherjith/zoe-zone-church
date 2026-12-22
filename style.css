@@ -45,6 +45,7 @@ label{display:grid;gap:5px;font-weight:700;font-size:16px}input,select,textarea{
 form{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}form.card>*{margin:0}form .full{grid-column:1/-1}
 .item{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-block:10px}.item .row{flex:none;gap:8px}
 #toast{position:fixed;left:50%;bottom:126px;translate:-50%;background:var(--ink);color:var(--bg);padding:13px 20px;border-radius:20px;z-index:9;width:max-content;max-width:92vw;font-weight:700}#toast:empty{display:none}
+.yes{background:#0c6b45;color:#fff}.past{display:flex;flex-wrap:wrap;gap:20px;align-items:center}.past img{width:min(100%,230px);aspect-ratio:1;object-fit:cover;border-radius:28px}.past>*{margin:0}
 .pre{white-space:pre-line}footer{padding-block:34px 20px}
 @media(max-width:480px){.item{flex-wrap:wrap}header b{font-size:19px}.lang button{padding:5px 11px}nav a{font-size:12.5px;letter-spacing:-.02em}:lang(ta) nav a{font-size:11px;letter-spacing:-.04em}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
