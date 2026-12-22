@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="utf-8"><title>Zoe Zone Church</title><meta name="description" content="Daily verse, Bible lessons and church news in Tamil and English">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2336d6">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"></head><body>
+<header style="padding-top:env(safe-area-inset-top,0px)"><div class="wrap"><b id="name">Zoe Zone Church</b><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ta">தமிழ்</button><button type="button" data-lang="en">English</button></div></div></header>
+<main id="app"></main><nav aria-label="Main"><div id="nav"></div></nav><div id="toast" role="status"></div>
+
+<script type="application/json" id="state"></script><script type="application/json" id="content"></script>
+<script>
+(async()=>{const get=async f=>{const r=await fetch(f);if(!r.ok)throw f;return r.text()};
+try{for(const [i,f] of [['content','content.json'],['state','church-data.json']]){const x=await get(f);JSON.parse(x);document.getElementById(i).textContent=x}
+const s=document.createElement('script');s.src='app.js';document.body.append(s)}
+catch{document.getElementById('app').innerHTML='<div class="wrap sec"><p class="big">இணையத்தைச் சரிபார்த்து மீண்டும் திறக்கவும். Check your internet and open the app again.</p></div>'}
+if('serviceWorker' in navigator&&!window.ZoeApp)navigator.serviceWorker.register('sw.js').catch(()=>{})})();
+</script></body></html>
