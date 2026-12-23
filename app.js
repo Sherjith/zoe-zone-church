@@ -65,8 +65,13 @@ async function phone(lines,me){
  const v=vs.find(v=>v.lang.toLowerCase().replace('_','-').startsWith(lang));if(!v&&lang==='ta'&&!/android/i.test(navigator.userAgent))throw 0;
  for(const s of lines.flatMap(chop)){if(me!==run)return;await new Promise((r,j)=>{const u=new SpeechSynthesisUtterance(s);u.lang=lang==='ta'?'ta-IN':'en-IN';if(v)u.voice=v;u.rate=.88;u.onend=r;u.onerror=e=>/cancel|interrupt/.test(e.error)?r():j(e);phone.u=u;speechSynthesis.speak(u)})}
 }
+// Verse references are read as chapter and verse, never as a clock time
+const REFS=new Set(Object.values(V).flatMap(v=>v.r));
+const ordTa=n=>{const u=['','ஒன்றாம்','இரண்டாம்','மூன்றாம்','நான்காம்','ஐந்தாம்','ஆறாம்','ஏழாம்','எட்டாம்','ஒன்பதாம்','பத்தாம்','பதினொன்றாம்','பன்னிரண்டாம்','பதின்மூன்றாம்','பதினான்காம்','பதினைந்தாம்','பதினாறாம்','பதினேழாம்','பதினெட்டாம்','பத்தொன்பதாம்'],s=['','ொன்றாம்','ிரண்டாம்','ுமூன்றாம்','ுநான்காம்','ைந்தாம்','ாறாம்','ேழாம்','ெட்டாம்','ொன்பதாம்'],d=['','','இருபத','முப்பத','நாற்பத','ஐம்பத'];return n===1?'முதலாம்':n<20?u[n]:n<60?(n%10?d[n/10|0]+'்த'+s[n%10]:d[n/10|0]+'ாம்'):n+'-ஆம்'};
+const aloud=l=>{if(!REFS.has(l))return l;const m=l.match(/^(?:([123]) )?(.+) (\d+):(\d+)$/);if(!m)return l;const [,b,n,c,v]=m;
+ return lang==='ta'?`${b?ordTa(+b)+' ':''}${n}, ${ordTa(+c)} அதிகாரம், ${ordTa(+v).replace(/ம்$/,'வது')} வசனம்`:`${b?['','First','Second','Third'][b]+' ':''}${n}, chapter ${c}, verse ${v}`};
 async function say(key,lines){
- if(speaking===key)return hush();hush();const me=run;speaking=key;mark();lines=lines.filter(Boolean);
+ if(speaking===key)return hush();hush();const me=run;speaking=key;mark();lines=lines.filter(Boolean).map(aloud);
  try{let ok=false;if(T)try{await T.speak(lines.map(text=>({text:text.slice(0,1900),language:lang,rate:.9})));ok=true}catch(e){if(me!==run)return;}
   if(!ok)await phone(lines,me)}catch{if(me===run)toast(lang==='ta'?t('novoice'):'This device has no voice for reading aloud.')}
  if(me===run){speaking=null;mark()}
