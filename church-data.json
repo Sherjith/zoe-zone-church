@@ -1,5 +1,5 @@
 {
- "id": "03a28e44-23da-45f3-8c50-fe9277325f21",
+ "id": "14a717dd-900d-4fac-bcd6-64be5b84704c",
  "info": {
   "name": "Zoe Zone Church",
   "nameTa": "ஸோயி ஸோன் சபை",
@@ -23,5 +23,17 @@
    "titleTa": "கிறிஸ்துமஸ் ஆராதனை"
   }
  ],
- "ser": []
+ "ser": [
+  {
+   "id": "ytbeqN0WLCgis",
+   "title": "Resurrection Sunday",
+   "titleTa": "உயிர்த்தெழுதல் ஞாயிறு",
+   "date": "2024-03-31",
+   "speaker": "Rev Anil Gowda, Pastor Sam Smith",
+   "ref": "",
+   "video": "https://www.youtube.com/live/beqN0WLCgis",
+   "notes": "",
+   "notesTa": ""
+  }
+ ]
 }
