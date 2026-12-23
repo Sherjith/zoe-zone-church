@@ -207,6 +207,7 @@ document.addEventListener('submit',e=>{e.preventDefault();const f={...form};for(
  else{if(tab==='ann'||tab==='pray'?!f.text&&!f.textTa:!f.title&&!f.titleTa)return toast('Please write something in English or Tamil first.');if(tab==='ev'&&f.kind==='once'&&!f.date)return toast('Please choose the date.');if(f.video&&!/^https:\/\//.test(f.video))return toast('The video link must start with https://');f.id??='i'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);need().put[tab][f.id]=f}
  saveDraft();form=blank();render();toast('Saved on this device. Press Save update file when you are ready.')});
 const hot=window.claude?.hot;try{hot?.snapshot(()=>({form,tab,quiz,J,Q,pr}))}catch{}
+window.zoePause=()=>aud?.pause();
 window.zoeRemind=ok=>{toast(ok===null?t('remoff'):ok?t('remy'):t('remno'));if(route()[0]==='today')render()};
 const boot=d=>{if(d?.quiz)quiz=d.quiz;if(d?.J)J=d.J;if(d?.Q)Q=d.Q;if(d?.pr)pr=d.pr;if(d?.tab){tab=d.tab;form=d.form}render()};
 if(hot?.ready)hot.ready(boot);else boot(hot?.data);
