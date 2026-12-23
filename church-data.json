@@ -1,5 +1,5 @@
 {
- "id": "14a717dd-900d-4fac-bcd6-64be5b84704c",
+ "id": "97af6574-c4fa-474d-9dfa-dbe273a7c71a",
  "info": {
   "name": "Zoe Zone Church",
   "nameTa": "ஸோயி ஸோன் சபை",
@@ -35,5 +35,19 @@
    "notes": "",
    "notesTa": ""
   }
- ]
+ ],
+ "voice": {
+  "ta": {
+   "1": {
+    "u": "audio/day1-ta.mp3",
+    "d": 58.6
+   }
+  },
+  "en": {
+   "1": {
+    "u": "audio/day1-en.mp3",
+    "d": 50.6
+   }
+  }
+ }
 }
