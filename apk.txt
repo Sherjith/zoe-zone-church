@@ -1,10 +1,11 @@
-5
+6
 index.html
 app.js
 style.css
 content.json
 icon-192.png
 pastor.jpg
+logo.png
 fonts/anek-tamil-latin-400-normal.woff2
 fonts/anek-tamil-latin-500-normal.woff2
 fonts/anek-tamil-latin-700-normal.woff2
