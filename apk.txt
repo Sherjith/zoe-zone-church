@@ -1,4 +1,4 @@
-6
+7
 index.html
 app.js
 style.css
@@ -16,3 +16,18 @@ fonts/anek-tamil-tamil-700-normal.woff2
 fonts/anek-tamil-tamil-800-normal.woff2
 fonts/noto-serif-tamil-latin-600-normal.woff2
 fonts/noto-serif-tamil-tamil-600-normal.woff2
+img/bread.jpg
+img/child.jpg
+img/cross.jpg
+img/crown.jpg
+img/day.jpg
+img/face.jpg
+img/heart.jpg
+img/manger.jpg
+img/night.jpg
+img/scroll.jpg
+img/sheep.jpg
+img/storm.jpg
+img/tomb.jpg
+img/word.jpg
+img/zoe.jpg
