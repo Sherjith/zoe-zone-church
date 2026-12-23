@@ -90,3 +90,4 @@ nav{background:light-dark(#fff,#14100d)}nav a{color:var(--soft)}nav a[aria-curre
 .listen.begin{background:var(--brand);color:var(--on);border:0}[data-r=today] .listen.begin{background:#17120f;color:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme=light])[lang] body[data-r=today] .listen.begin{background:#e2bd7c;color:#17120f}}
 .pick h3{text-wrap:balance}
 .nt .hero{object-position:0 0}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;max-width:520px}.days button{min-height:44px;padding:0;border-radius:10px;border:1.5px solid var(--line);background:none}.days button:disabled{opacity:.42;cursor:default}.days .dn1{background:#e2bd7c;border-color:#e2bd7c;color:#17120f}.days [aria-current]{outline:2px solid #c20d14;outline-offset:2px}.wide1{width:100%;max-width:520px;min-height:60px;font-size:19px}#cert{display:block;width:min(100%,380px);height:auto;aspect-ratio:4/5;border-radius:14px;background:#17120f}
